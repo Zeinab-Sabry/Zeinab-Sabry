@@ -42,5 +42,6 @@ I am interested in scientific research and AI applications in healthcare.
 
 <p>
 <a href="https://www.linkedin.com/in/zeinabsapryy" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Zeinab%20Sabry-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 </p>
