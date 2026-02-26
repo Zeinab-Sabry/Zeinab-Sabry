@@ -1,6 +1,5 @@
 <h1>
-  <img src="https://media.giphy.com/media/26AHONQ79FdWZhAI0/giphy.gif" width="40"/>
-  Hello, I'm Zeinab Sabry
+👋 Hello! I'm Zeinab Sabry
 </h1>
 
 <p>
@@ -39,20 +38,10 @@ I am interested in scientific research and AI applications in healthcare.
   <li>Omtimization</li>
 </ul>
 
-<h3>GitHub Stats</h3>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Zeinab-Sabry&show_icons=true&theme=tokyonight" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeinab-Sabry&layout=compact&theme=tokyonight" />
-</p>
-
 <h3>Connect with me</h3>
 
 <p>
 <a href="https://www.linkedin.com/in/zeinabsapryy" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Zeinab%20Sabry-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://coopsandcareers.wit.edu/blog/2022/08/12/the-benefits-of-using-linkedin-for-your-career/" />
 </a>
 </p>
