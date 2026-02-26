@@ -42,6 +42,5 @@ I am interested in scientific research and AI applications in healthcare.
 
 <p>
 <a href="https://www.linkedin.com/in/zeinabsapryy" target="_blank">
-<img src="https://coopsandcareers.wit.edu/blog/2022/08/12/the-benefits-of-using-linkedin-for-your-career/" />
 </a>
 </p>
